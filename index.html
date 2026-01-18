@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <!-- Define o tipo de caractere (acentos, ç, etc.) -->
+  <meta charset="UTF-8">
+
+  <!-- Título que aparece na aba do navegador -->
+  <title>Agenda Avançada</title>
+
+  <!-- Importa o arquivo CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Container principal da agenda -->
+  <div class="container">
+
+    <!-- Título da aplicação -->
+    <h1>📅 Agenda Pessoal</h1>
+
+    <!-- Área onde o usuário cria um compromisso -->
+    <div class="form">
+
+      <!-- Campo para o nome do compromisso -->
+      <input type="text" id="title" placeholder="Ex: Prova de matemática">
+
+      <!-- Campo para selecionar a data -->
+      <input type="date" id="date">
+
+      <!-- Campo para selecionar o horário -->
+      <input type="time" id="time">
+
+      <!-- Campo para escolher a prioridade -->
+      <select id="priority">
+        <option value="low">Prioridade Baixa</option>
+        <option value="medium">Prioridade Média</option>
+        <option value="high">Prioridade Alta</option>
+      </select>
+
+      <!-- Botão para adicionar o compromisso -->
+      <button id="add">Adicionar compromisso</button>
+    </div>
+
+    <!-- Lista onde os compromissos aparecem -->
+    <ul id="list"></ul>
+
+  </div>
+
+  <!-- Importa o arquivo JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
